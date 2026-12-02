@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Sog'lom turmush tarzi</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sog'lom turmush tarzi</h1>
+
+        <div class="cards-wrapper">
+            <!-- Kun tartibi jadvali kartasi -->
+            <div class="card">
+                <h2>Kun tartibi</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Soat</th>
+                            <th>Mashg'ulot</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>07:00</td>
+                            <td>Uyg'onish va badantarbiya</td>
+                        </tr>
+                        <tr>
+                            <td>07:30</td>
+                            <td>Sog'lom nonushta</td>
+                        </tr>
+                        <tr>
+                            <td>09:00</td>
+                            <td>Ish / O'qish jarayoni</td>
+                        </tr>
+                        <tr>
+                            <td>13:00</td>
+                            <td>Tushlik va qisqa dam olish</td>
+                        </tr>
+                        <tr>
+                            <td>16:00</td>
+                            <td>Toza havoda sayr qilish</td>
+                        </tr>
+                        <tr>
+                            <td>19:00</td>
+                            <td>Kechki ovqat va yengil mashq</td>
+                        </tr>
+                        <tr>
+                            <td>22:00</td>
+                            <td>Uyquga tayyorgarlik</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Foydali maslahatlar kartasi -->
+            <div class="card">
+                <h2>Foydali maslahatlar</h2>
+                <ul class="tips-list">
+                    <li>Kun davomida kamida 2 litr toza suv iching.</li>
+                    <li>Har kuni kamida 7-8 soat uxlab dam oling.</li>
+                    <li>Muntazam ravishda 10,000 qadam yurishga harakat qiling.</li>
+                    <li>Sabzavot, meva va oqsilga boy mahsulotlarni iste'mol qiling.</li>
+                    <li>Zararli odatlardan voz keching va stressdan saqlaning.</li>
+                    <li>Har kuni ertalabki badantarbiya bilan shug'ullaning.</li>
+                </ul>
+            </div>
+
+            <!-- Natijalarim formasi kartasi -->
+            <div class="card">
+                <h2>Natijalarim</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="sana">Sana:</label>
+                        <input type="date" id="sana" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="qadamlar">Qadamlar soni:</label>
+                        <input type="number" id="qadamlar" placeholder="Masalan: 8500" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Mashg'ulot turi:</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="mashgulot" value="yugurish"> Yugurish</label>
+                            <label><input type="checkbox" name="mashgulot" value="fitness"> Fitness</label>
+                            <label><input type="checkbox" name="mashgulot" value="suzish"> Suzish</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="izoh">Izoh:</label>
+                        <textarea id="izoh" rows="3" placeholder="Bugungi natijalar haqida fikr..."></textarea>
+                    </div>
+
+                    <button
